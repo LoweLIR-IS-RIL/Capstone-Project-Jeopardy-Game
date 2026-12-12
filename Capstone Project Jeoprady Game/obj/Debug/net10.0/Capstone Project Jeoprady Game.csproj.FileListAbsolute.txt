@@ -1,0 +1,15 @@
+D:\CS 1400\Capstone Project Jeoprady Game\Capstone Project Jeoprady Game\bin\Debug\net10.0\Capstone Project Jeoprady Game.exe
+D:\CS 1400\Capstone Project Jeoprady Game\Capstone Project Jeoprady Game\bin\Debug\net10.0\Capstone Project Jeoprady Game.deps.json
+D:\CS 1400\Capstone Project Jeoprady Game\Capstone Project Jeoprady Game\bin\Debug\net10.0\Capstone Project Jeoprady Game.runtimeconfig.json
+D:\CS 1400\Capstone Project Jeoprady Game\Capstone Project Jeoprady Game\bin\Debug\net10.0\Capstone Project Jeoprady Game.dll
+D:\CS 1400\Capstone Project Jeoprady Game\Capstone Project Jeoprady Game\bin\Debug\net10.0\Capstone Project Jeoprady Game.pdb
+D:\CS 1400\Capstone Project Jeoprady Game\Capstone Project Jeoprady Game\obj\Debug\net10.0\Capstone Project Jeoprady Game.GeneratedMSBuildEditorConfig.editorconfig
+D:\CS 1400\Capstone Project Jeoprady Game\Capstone Project Jeoprady Game\obj\Debug\net10.0\Capstone Project Jeoprady Game.AssemblyInfoInputs.cache
+D:\CS 1400\Capstone Project Jeoprady Game\Capstone Project Jeoprady Game\obj\Debug\net10.0\Capstone Project Jeoprady Game.AssemblyInfo.cs
+D:\CS 1400\Capstone Project Jeoprady Game\Capstone Project Jeoprady Game\obj\Debug\net10.0\Capstone Project Jeoprady Game.csproj.CoreCompileInputs.cache
+D:\CS 1400\Capstone Project Jeoprady Game\Capstone Project Jeoprady Game\obj\Debug\net10.0\Capstone Project Jeoprady Game.dll
+D:\CS 1400\Capstone Project Jeoprady Game\Capstone Project Jeoprady Game\obj\Debug\net10.0\refint\Capstone Project Jeoprady Game.dll
+D:\CS 1400\Capstone Project Jeoprady Game\Capstone Project Jeoprady Game\obj\Debug\net10.0\Capstone Project Jeoprady Game.pdb
+D:\CS 1400\Capstone Project Jeoprady Game\Capstone Project Jeoprady Game\obj\Debug\net10.0\Capstone Project Jeoprady Game.genruntimeconfig.cache
+D:\CS 1400\Capstone Project Jeoprady Game\Capstone Project Jeoprady Game\obj\Debug\net10.0\ref\Capstone Project Jeoprady Game.dll
+D:\CS 1400\Capstone Project Jeoprady Game\Capstone Project Jeoprady Game\obj\Debug\net10.0\Capstone.4DD89706.Up2Date
